@@ -4,7 +4,7 @@
 
 [![시계와 AI 작업 목록, 집중 타이머를 오가는 브라우저 예시](docs/cover.png)](https://kangyunho1221.github.io/toss-front-kit/)
 
-[기기 없이 데모 열기 ↗](https://kangyunho1221.github.io/toss-front-kit/) · [USB와 백업](docs/guide.md) · [빨간 복구 화면](docs/recovery.md) · [Orca와 홈 설정](docs/desk.md) · [English](#english)
+[기기 없이 데모 열기 ↗](https://kangyunho1221.github.io/toss-front-kit/) · [스킬 ZIP 받기](https://github.com/KangYunHo1221/toss-front-kit/releases/latest) · [USB와 백업](docs/guide.md) · [빨간 복구 화면](docs/recovery.md) · [Orca와 홈 설정](docs/desk.md) · [English](#english)
 
 ## AI에게 이 문장만 보내세요
 
@@ -32,7 +32,7 @@ python3 -I front.py demo --json
 | 예시만 확인 | `python3 -I front.py demo` | 미리 정한 샘플값 |
 | 허용한 USB 기기 한 대 조회 | `python3 -I front.py inspect --json` | 시스템 속성과 참고 사례를 비교 |
 | 직접 보유한 이미지 폴더 확인 | `python3 -I front.py rom "/path/to/images" --json` | 크기와 SHA-256 대조 |
-| Codex 등에서 반복 사용 | [독립형 스킬 폴더](skills/toss-front-check/) | SKILL.md 및 scripts를 함께 사용 |
+| Codex 등에서 반복 사용 | [독립형 스킬 폴더](skills/toss-front-check/) | [스킬 압축 파일과 사용법](https://github.com/KangYunHo1221/toss-front-kit/releases/latest) |
 
 `BASELINE_ONLY`는 출발점 일부만 일치합니다. `TARGET_PRESENT`이면 재설치를 멈추고 홈을 확인하세요. `REVIEW`면 다른 항목부터 확인하세요. `FILES_MATCH`도 설치 허가가 아닙니다. 이 도구는 자동 기록, 초기화, 백업 전송을 하지 않습니다. [결과 해석과 오류 해결](docs/guide.md)
 
@@ -49,7 +49,7 @@ python3 -I front.py demo --json
 
 ## 화면 예시
 
-[브라우저에서 바로 열거나](https://kangyunho1221.github.io/toss-front-kit/) [저장소 ZIP](https://github.com/KangYunHo1221/toss-front-kit/archive/refs/heads/main.zip)을 풀고 `docs/index.html`을 브라우저로 열어 보세요. 시계·가상 작업 목록·타이머를 눌러보고 내 상황에 맞는 시작 단계를 선택할 수 있습니다. 예시 화면은 인터넷이나 기기에 연결하지 않습니다.
+[브라우저에서 바로 열거나](https://kangyunho1221.github.io/toss-front-kit/) [저장소 ZIP](https://github.com/KangYunHo1221/toss-front-kit/archive/refs/heads/main.zip)을 풀고 `docs/index.html`을 브라우저로 열어 보세요. 시계·가상 작업 목록·타이머를 눌러보고 내 상황에 맞는 시작 단계를 선택할 수 있습니다. 예시 화면에 표시된 작업과 타이머는 브라우저 안에서만 동작합니다.
 
 이 저장소에는 가이드, 읽기 전용 점검 코드, 예시 웹 화면만 있습니다. ROM과 APK, 설치용 개인 런처, 백업과 계정 정보는 포함하지 않습니다. [공식 Orca 모바일 앱](https://orca.dev/docs/mobile)만 따로 사용해도 됩니다.
 
