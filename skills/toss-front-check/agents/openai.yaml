@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toss Front Check"
+  short_description: "토스 프론트의 USB 기기 정보와 ROM 파일을 읽기 전용으로 대조합니다"
+  default_prompt: "$toss-front-check로 내 기기와 참고 사례의 차이를 확인하고 다음 한 단계를 알려줘."

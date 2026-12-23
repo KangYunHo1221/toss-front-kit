@@ -1,0 +1,47 @@
+name: "프론트 호환성 사례"
+description: "개인정보 없이 확인한 범위만 공유합니다."
+title: "[사례] "
+body:
+  - type: markdown
+    attributes:
+      value: "공개 게시판입니다. 사진·백업·로그·일련번호·IP·결제·계정·페어링 정보를 올리지 마세요."
+  - type: input
+    id: model
+    attributes:
+      label: "모델 계열과 제조사 빌드"
+      placeholder: "예) p681x / 761"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "현재 OS"
+      placeholder: "예) Android 11 / LineageOS 18.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "확인한 단계"
+      options:
+        - "USB 조회"
+        - "파일 검증"
+        - "백업"
+        - "부팅 및 복구"
+        - "홈 및 앱"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "예상과 실제 결과"
+      description: "어느 단계에서 무엇이 달랐나요? 기기별 정보는 빼고 요약해 주세요."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "공개 전 확인"
+      options:
+        - label: "개인정보와 기기 식별자, 인증 정보, 결제 자료를 제외했습니다."
+          required: true
