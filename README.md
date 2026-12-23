@@ -2,9 +2,9 @@
 
 **결제하던 화면을 책상 위 AI 작업판으로.** 사용을 마친 토스 프론트 한 대를 Android 11에서 13으로 옮긴 기록과, 내 기기가 같은 조건인지 점검하는 도구입니다.
 
-[![시계와 AI 작업 목록, 집중 타이머를 오가는 브라우저 예시](docs/cover.png)](docs/index.html)
+[![시계와 AI 작업 목록, 집중 타이머를 오가는 브라우저 예시](docs/cover.png)](https://kangyunho1221.github.io/toss-front-kit/)
 
-[기기 없이 화면 보기](#화면-예시) · [USB와 백업](docs/guide.md) · [빨간 복구 화면](docs/recovery.md) · [Orca와 홈 설정](docs/desk.md) · [English](#english)
+[기기 없이 데모 열기 ↗](https://kangyunho1221.github.io/toss-front-kit/) · [USB와 백업](docs/guide.md) · [빨간 복구 화면](docs/recovery.md) · [Orca와 홈 설정](docs/desk.md) · [English](#english)
 
 ## AI에게 이 문장만 보내세요
 
@@ -49,7 +49,7 @@ python3 -I front.py demo --json
 
 ## 화면 예시
 
-[저장소 ZIP](https://github.com/KangYunHo1221/toss-front-kit/archive/refs/heads/main.zip)을 풀고 `docs/index.html`을 브라우저로 열어 보세요. 시계·가상 작업 목록·타이머를 눌러보고 내 상황에 맞는 시작 단계를 선택할 수 있습니다. 예시 화면은 인터넷이나 기기에 연결하지 않습니다.
+[브라우저에서 바로 열거나](https://kangyunho1221.github.io/toss-front-kit/) [저장소 ZIP](https://github.com/KangYunHo1221/toss-front-kit/archive/refs/heads/main.zip)을 풀고 `docs/index.html`을 브라우저로 열어 보세요. 시계·가상 작업 목록·타이머를 눌러보고 내 상황에 맞는 시작 단계를 선택할 수 있습니다. 예시 화면은 인터넷이나 기기에 연결하지 않습니다.
 
 이 저장소에는 가이드, 읽기 전용 점검 코드, 예시 웹 화면만 있습니다. ROM과 APK, 설치용 개인 런처, 백업과 계정 정보는 포함하지 않습니다. [공식 Orca 모바일 앱](https://orca.dev/docs/mobile)만 따로 사용해도 됩니다.
 
